@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obadare Ayokunle | Web Developer & Cybersecurity Analyst</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">
+                    <img src="logo.png" alt="ORBAD Logo">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" onclick="toggleTheme()">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-bg-circle circle-1"></div>
+            <div class="hero-bg-circle circle-2"></div>
+        </div>
+        
+        <div class="floating-element">
+            <i class="fas fa-shield-alt fa-2x"></i>
+        </div>
+        <div class="floating-element">
+            <i class="fas fa-code fa-2x"></i>
+        </div>
+        <div class="floating-element">
+            <i class="fas fa-server fa-2x"></i>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1>Obadare Ayokunle</h1>
+                <h3><span id="typing"></span></h3>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:youremail@example.com"><i class="far fa-envelope"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="fade-in">About Me</h2>
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <p>I'm a passionate Web Developer and Cybersecurity Analyst with expertise in creating secure, efficient, and user-friendly web applications. My journey in technology has equipped me with a diverse skill set that bridges development and security.</p>
+                    <p>With experience in HTML, CSS, JavaScript, PHP, MySQL, and Python, I build robust web solutions while ensuring they adhere to security best practices. My cybersecurity background allows me to develop applications with a security-first mindset.</p>
+                    <p>I hold certifications in Cisco CyberOps Associate and Full Stack Web Development, which validate my technical capabilities in both development and security domains.</p>
+                    <a href="CV.docx" class="btn">Download CV</a>
+                </div>
+                <div class="about-image fade-in">
+                    <div class="image-container">
+                        <img src="images/profile.jpg" alt="Obadare Ayokunle">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="fade-in">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card fade-in">
+                    <h3><i class="fas fa-code"></i> Web Development</h3>
+                    <p>Building responsive and dynamic web applications with modern technologies and frameworks.</p>
+                    
+                    <div class="skill-progress">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML/CSS</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>PHP</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Python</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card fade-in">
+                    <h3><i class="fas fa-shield-alt"></i> Cybersecurity</h3>
+                    <p>Protecting systems and networks from digital attacks and ensuring data integrity and confidentiality.</p>
+                    
+                    <div class="skill-progress">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Threat Analysis</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="88%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Network Security</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Vulnerability Assessment</span>
+                                <span>82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-tags">
+                        <span class="skill-tag">Threat Analysis</span>
+                        <span class="skill-tag">Vulnerability Assessment</span>
+                        <span class="skill-tag">Cisco CyberOps</span>
+                        <span class="skill-tag">Network Security</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card fade-in">
+                    <h3><i class="fas fa-tools"></i> Tools & Technologies</h3>
+                    <p>Utilizing industry-standard tools to develop, test, and secure applications and systems.</p>
+                    
+                    <div class="skill-progress">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Git</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Linux</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Docker</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Nmap</span>
+                        <span class="skill-tag">Wireshark</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="fade-in">Certifications</h2>
+            <div class="cert-grid">
+                <div class="cert-card fade-in" onclick="openCertModal('images/cert2.png','Cisco CyberOps Associate')">
+                    <div class="cert-image">
+                        <img src="images/cert2.png" alt="Cisco CyberOps">
+                        <div class="cert-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                    <p>Cisco CyberOps Associate</p>
+                </div>
+
+                <div class="cert-card fade-in" onclick="openCertModal('images/cert1.png','Full Stack Web Development')">
+                    <div class="cert-image">
+                        <img src="images/cert1.png" alt="Full Stack Dev">
+                        <div class="cert-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                    <p>Full Stack Web Development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="fade-in">Projects</h2>
+            
+            <div class="project-filters fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="cyber">Cybersecurity</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+            
+            <div class="project-grid">
+                <div class="project-card fade-in" data-category="web">
+                    <div class="project-image">
+                        <img src="images/project3.png" alt="Ugwuuvuoma Club">
+                        <div class="project-overlay">
+                            <a href="https://www.ugwuuvuoma.com/" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p>Club Website</p>
+                </div>
+
+                <div class="project-card fade-in" data-category="web">
+                    <div class="project-image">
+                        <img src="images/project4.png" alt="WLM Church">
+                        <div class="project-overlay">
+                            <a href="https://www.worldlivingmissionary.com.ng/" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p>Church Website</p>
+                </div>
+
+                <div class="project-card fade-in" data-category="web">
+                    <div class="project-image">
+                        <img src="images/project5.png" alt="Hotel Website">
+                        <div class="project-overlay">
+                            <a href="https://whatahotel.com/home-away-from-home/" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p>Hotel Website</p>
+                </div>
+
+                <div class="project-card fade-in" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="images/project6.png" alt="E-commerce Website">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p>E-commerce Website</p>
+                </div>
+
+                <div class="project-card fade-in" data-category="cyber" onclick="openModal('Incident Reporting System','Web application for reporting and tracking IT issues. Built with PHP, MySQL, and JavaScript. Features user authentication, ticket management, and real-time notifications.')">
+                    <div class="project-image">
+                        <img src="images/project2.png" alt="Incident Reporting System">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p>Incident Reporting System</p>
+                </div>
+                
+                <div class="project-card fade-in" data-category="cyber" onclick="openModal('Server Management Dashboard','Real-time server monitoring dashboard that displays system metrics, network status, and security alerts. Provides administrators with insights into server performance and potential issues.')">
+                    <div class="project-image">
+                        <img src="images/project1.png" alt="Server Dashboard">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p>Server Management Dashboard</p>
+                </div>
+                
+                <div class="project-card fade-in" data-category="fullstack" onclick="openModal('Secure Authentication System','A multi-factor authentication system with biometric verification, one-time passwords, and behavior analysis for enhanced security.')">
+                    <div class="project-image">
+                        <img src="images/project7.png" alt="Authentication System">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p>Secure Authentication System</p>
+                </div>
+                
+                <div class="project-card fade-in" data-category="cyber" onclick="openModal('Network Vulnerability Scanner','Custom tool for scanning networks to identify security vulnerabilities, open ports, and potential attack vectors with detailed reporting capabilities.')">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1563207153-f403bf289096?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" alt="Network Scanner">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p>Network Vulnerability Scanner</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Project Details -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+            <div class="hero-btns" style="margin-top: 2rem;">
+                <a href="#" class="btn">Live Demo</a>
+                <a href="#" class="btn btn-outline">View Code</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certificate Modal -->
+    <div id="certModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCertModal()">&times;</span>
+            <img id="certImage" src="" alt="Certificate" class="cert-popup-img">
+            <p id="certTitle" style="text-align: center; font-size: 1.3rem; font-weight: 600;"></p>
+            <div class="hero-btns" style="margin-top: 2rem; justify-content: center;">
+                <a href="#" class="btn">Verify Certificate</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Form -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="fade-in">Contact Me</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item fade-in">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>ayostarobad@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item fade-in">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Lagos, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="contact-item fade-in">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+234 70 7290 0750</p>
+                        </div>
+                    </div>
+                    <div class="contact-item fade-in">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Availability</h4>
+                            <p>Open for freelance opportunities</p>
+                        </div>
+                    </div>
+                </div>
+                <form action="send_mail.php" method="POST" class="fade-in">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#home">
+                        <img src="logo.png" alt="ORBAD Logo">
+                    </a>
+                </div>
+
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>&copy; 2025 Obadare Ayomide | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
